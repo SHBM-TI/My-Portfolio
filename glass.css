@@ -113,3 +113,19 @@ body::after{            /* fine film grain over everything, glass included */
 
 /* spacing between the education entries */
 .education-item+.education-item{margin-top:25px}
+
+/* ---------- additions: new projects, certifications, wider tech grid ---------- */
+.tech-grid{grid-template-columns:repeat(6,1fr)}
+.project-typodna,.project-birthday{display:grid;place-items:center}
+.project-typodna{background:radial-gradient(circle at 40% 60%,rgba(233,176,75,.26),transparent 55%),#170f0e}
+.project-birthday{background:radial-gradient(circle at 60% 40%,rgba(184,40,63,.3),transparent 55%),#120e12}
+.moon-symbol{width:110px;height:110px;border-radius:50%;
+  box-shadow:inset -30px -8px 0 0 var(--purple-light),0 0 70px rgba(233,176,75,.22);transform:rotate(-12deg)}
+.cert-grid{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.cert-item{padding:20px 24px;border:1px solid var(--border);border-radius:18px;background:var(--glass);transition:.35s}
+.cert-item:hover{background:rgba(255,236,220,.1);transform:translateY(-4px)}
+.cert-item h3{font-family:"Space Grotesk";font-size:1rem;font-weight:600;color:var(--white)}
+.cert-item p{margin-top:6px;color:var(--muted);font-size:.75rem}
+@media(max-width:1000px){.tech-grid{grid-template-columns:repeat(4,1fr)}}
+@media(max-width:750px){.cert-grid{grid-template-columns:1fr}}
+@media(max-width:500px){.tech-grid{grid-template-columns:repeat(2,1fr)}}
